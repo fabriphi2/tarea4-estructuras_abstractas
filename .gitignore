@@ -1,0 +1,12 @@
+# Ejecutables
+servidor
+ejemplos/ejemplo1
+ejemplos/ejemplo2
+ejemplos/ejemplo3
+
+# Base de datos generada
+IE0217.db
+
+# Objetos y temporales
+*.o
+*.log
